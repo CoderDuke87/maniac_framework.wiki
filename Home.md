@@ -1,4 +1,7 @@
-# The Maniac Framework 1,##
+# The Maniac Framework #
 Welcome to the maniac_framework wiki!
 
-# Installation 2, ##
+# Installation ##
+
+# Using ##
+
