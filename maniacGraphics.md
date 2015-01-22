@@ -7,6 +7,6 @@ In the Current Version 1.0 there are:
 * Drw_Rect()
 * Drw_Ellipsis()
 * Drw_Grid()
-* **Drw_Lightning()**
+* Drw_Lightning()
 _This Method draws kind of a Lightning effect.
 _
