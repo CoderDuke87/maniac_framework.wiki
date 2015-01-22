@@ -5,3 +5,5 @@ Welcome to the maniac_framework wiki!
 
 # Using ##
 
+[Modules](Modules)
+
